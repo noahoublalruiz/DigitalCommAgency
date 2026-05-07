@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="DigitalCommAgency - Agence de création de sites web et SEO premium basée à Rodez.">
+    <title>DigitalCommAgency | Agence Web Premium à Rodez</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&family=Playfair+Display:ital,wght@0,500;1,500;1,700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- Preloader -->
+    <div id="preloader">
+        <div class="pl-panel pl-top"></div>
+        <div class="pl-panel pl-bottom"></div>
+        <div class="pl-content">
+            <div class="pl-logo">DCA</div>
+            <div class="pl-number" id="plNumber">0</div>
+        </div>
+    </div>
+
+    <!-- Grain overlay -->
+    <div class="grain"></div>
+
+    <!-- Custom cursor -->
+    <div class="c-dot" id="cDot"></div>
+    <div class="c-ring" id="cRing"></div>
+
+    <!-- Scroll progress -->
+    <div class="scroll-bar" id="scrollBar"></div>
+
+    <!-- Header -->
+    <header id="header">
+        <div class="nav-wrap">
+            <a href="#accueil" class="nav-logo">
+                <img src="assets/media__1776020964850.png" alt="DigitalCommAgency">
+            </a>
+            <nav class="nav-links" id="navLinks">
+                <a href="#accueil" class="nav-link">Accueil</a>
+                <a href="#services" class="nav-link">Services</a>
+                <a href="#a-propos" class="nav-link">À Propos</a>
+                <a href="#portfolio" class="nav-link">Réalisations</a>
+                <a href="#contact" class="nav-cta">Démarrer un projet</a>
+            </nav>
+            <button class="burger" id="burger" aria-label="Ouvrir le menu">
+                <span></span><span></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- HERO -->
+    <section id="accueil" class="hero">
+        <canvas id="heroCanvas"></canvas>
+        <div class="hero-inner container">
+            <div class="hero-badge" id="heroBadge">
+                <span class="badge-dot"></span>
+                Agence Web & SEO — Rodez, France
+            </div>
+            <h1 class="hero-title">
+                <span class="line-mask"><span class="line-text" id="heroLine1">Propulsez votre</span></span>
+                <span class="line-mask"><span class="line-text" id="heroLine2">identité <em>numérique</em></span></span>
+            </h1>
+            <p class="hero-sub" id="heroSub">Design premium · Technologie de pointe · Résultats mesurables</p>
+            <div class="hero-actions" id="heroActions">
+                <a href="#contact" class="btn-primary magnetic">
+                    <span>Démarrer un projet</span>
+                    <svg viewBox="0 0 24 24" fill="none"><path d="M7 17L17 7M17 7H7M17 7V17" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+                </a>
+                <a href="#portfolio" class="btn-ghost">Voir nos réalisations</a>
+            </div>
+            <div class="hero-scroll" id="heroScroll">
+                <div class="scroll-mouse"><div class="scroll-wheel"></div></div>
+                <span>Défiler</span>
+            </div>
+        </div>
+        <div class="orb orb-1"></div>
+        <div class="orb orb-2"></div>
+        <div class="orb orb-3"></div>
+    </section>
+
+    <!-- MARQUEE -->
+    <div class="marquee-wrap">
+        <div class="marquee-track" id="marqueeTrack">
+            <div class="marquee-content">
+                <span>Création Web</span><b>·</b><span>SEO Premium</span><b>·</b><span>Design UI/UX</span><b>·</b><span>E-commerce</span><b>·</b><span>Branding Digital</span><b>·</b><span>Performance</span><b>·</b>
+                <span>Création Web</span><b>·</b><span>SEO Premium</span><b>·</b><span>Design UI/UX</span><b>·</b><span>E-commerce</span><b>·</b><span>Branding Digital</span><b>·</b><span>Performance</span><b>·</b>
+            </div>
+            <div class="marquee-content" aria-hidden="true">
+                <span>Création Web</span><b>·</b><span>SEO Premium</span><b>·</b><span>Design UI/UX</span><b>·</b><span>E-commerce</span><b>·</b><span>Branding Digital</span><b>·</b><span>Performance</span><b>·</b>
+                <span>Création Web</span><b>·</b><span>SEO Premium</span><b>·</b><span>Design UI/UX</span><b>·</b><span>E-commerce</span><b>·</b><span>Branding Digital</span><b>·</b><span>Performance</span><b>·</b>
+            </div>
+        </div>
+    </div>
+
+    <!-- SERVICES -->
+    <section id="services" class="services">
+        <div class="container">
+            <div class="section-label reveal-up">NOS EXPERTISES</div>
+            <h2 class="section-title reveal-split">Des solutions qui <em>transforment</em></h2>
+            <div class="services-grid">
+
+                <div class="s-card tilt-card reveal-up" data-delay="0">
+                    <div class="card-glow"></div>
+                    <span class="card-num">01</span>
+                    <div class="card-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M17.25 6.75L22.5 12l-5.25 5.25m-10.5 0L1.5 12l5.25-5.25m7.5-3l-4.5 16.5"/></svg>
+                    </div>
+                    <h3>Création de Sites Web</h3>
+                    <p>Sites vitrines et e-commerce rapides, responsives, conçus pour convertir et impressionner vos visiteurs.</p>
+                    <div class="card-link">En savoir plus <span>→</span></div>
+                </div>
+
+                <div class="s-card tilt-card reveal-up" data-delay="150">
+                    <div class="card-glow"></div>
+                    <span class="card-num">02</span>
+                    <div class="card-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M2.25 18L9 11.25l4.306 4.307a11.95 11.95 0 015.814-5.519l2.74-1.22m0 0l-5.94-2.28m5.94 2.28l-2.28 5.941"/></svg>
+                    </div>
+                    <h3>Référencement SEO</h3>
+                    <p>Stratégies avancées pour dominer les résultats Google et attirer un trafic qualifié en continu.</p>
+                    <div class="card-link">En savoir plus <span>→</span></div>
+                </div>
+
+                <div class="s-card tilt-card reveal-up" data-delay="300">
+                    <div class="card-glow"></div>
+                    <span class="card-num">03</span>
+                    <div class="card-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M9.53 16.122a3 3 0 00-5.78 1.128 2.25 2.25 0 01-2.4 2.245 4.5 4.5 0 008.4-2.245c0-.399-.078-.78-.22-1.128zm0 0a15.998 15.998 0 003.388-1.62m-5.043-.025a15.994 15.994 0 011.622-3.395m3.42 3.42a15.995 15.995 0 004.764-4.648l3.876-5.814a1.151 1.151 0 00-1.597-1.597L14.146 6.32a15.996 15.996 0 00-4.649 4.763m3.42 3.42a6.776 6.776 0 00-3.42-3.42"/></svg>
+                    </div>
+                    <h3>Design UI/UX</h3>
+                    <p>Interfaces intuitives et esthétiques pensées pour maximiser l'engagement et la conversion.</p>
+                    <div class="card-link">En savoir plus <span>→</span></div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="a-propos" class="about">
+        <div class="container about-grid">
+            <div class="about-visual reveal-up">
+                <div class="about-img-frame">
+                    <img src="assets/about_image.png" alt="DigitalCommAgency à Rodez" class="about-img">
+                    <div class="img-overlay"></div>
+                </div>
+                <div class="about-float">
+                    <div class="float-num counter" data-target="50">0</div>
+                    <div class="float-label">Projets livrés</div>
+                </div>
+            </div>
+            <div class="about-content">
+                <div class="section-label reveal-up">À PROPOS</div>
+                <h2 class="section-title reveal-split">L'excellence<br>depuis <em>Rodez</em></h2>
+                <p class="reveal-up">Chez DigitalCommAgency, nous combinons design premium et technologie de pointe pour créer des expériences web qui marquent les esprits.</p>
+                <p class="reveal-up" style="--d:0.1s">Basée au cœur de Rodez, notre agence accompagne les entreprises ambitieuses dans leur transformation digitale avec une approche 100% sur-mesure.</p>
+                <div class="stats-row">
+                    <div class="stat reveal-up" style="--d:0.15s">
+                        <div class="stat-val"><span class="counter" data-target="100">0</span><em>%</em></div>
+                        <div class="stat-lab">Sur-mesure</div>
+                    </div>
+                    <div class="stat reveal-up" style="--d:0.25s">
+                        <div class="stat-val"><span class="counter" data-target="3">0</span><em>×</em></div>
+                        <div class="stat-lab">Plus de visibilité</div>
+                    </div>
+                    <div class="stat reveal-up" style="--d:0.35s">
+                        <div class="stat-val"><span class="counter" data-target="24">0</span><em>h</em></div>
+                        <div class="stat-lab">Réactivité</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PORTFOLIO -->
+    <section id="portfolio" class="portfolio">
+        <div class="container">
+            <div class="section-label reveal-up">RÉALISATIONS</div>
+            <h2 class="section-title reveal-split">Notre <em>travail</em> parle</h2>
+        </div>
+        <div class="p-list">
+            <div class="p-row reveal-up" data-index="01">
+                <div class="p-row-inner">
+                    <span class="p-num">01</span>
+                    <h3 class="p-name">VisionaryTech</h3>
+                    <span class="p-tag">SaaS · Intelligence Artificielle</span>
+                    <span class="p-arrow">↗</span>
+                </div>
+                <div class="p-hover-img">
+                    <img src="assets/portfolio_1.png" alt="VisionaryTech">
+                </div>
+            </div>
+            <div class="p-row reveal-up" data-delay="100" data-index="02">
+                <div class="p-row-inner">
+                    <span class="p-num">02</span>
+                    <h3 class="p-name">L'Histoire Porsche</h3>
+                    <span class="p-tag">Événementiel · Immersif</span>
+                    <span class="p-arrow">↗</span>
+                </div>
+                <div class="p-hover-img">
+                    <img src="assets/portfolio_2.png" alt="Histoire Porsche">
+                </div>
+            </div>
+            <div class="p-row reveal-up" data-delay="200" data-index="03">
+                <div class="p-row-inner">
+                    <span class="p-num">03</span>
+                    <h3 class="p-name">Noir Padel</h3>
+                    <span class="p-tag">Sport Premium · Réservation</span>
+                    <span class="p-arrow">↗</span>
+                </div>
+                <div class="p-hover-img">
+                    <img src="assets/portfolio_3.png" alt="Noir Padel">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PROCESS -->
+    <section class="process">
+        <div class="container">
+            <div class="section-label reveal-up">MÉTHODE</div>
+            <h2 class="section-title reveal-split">Comment nous <em>travaillons</em></h2>
+            <div class="process-grid">
+                <div class="proc-step reveal-up" style="--d:0s">
+                    <div class="proc-num">01</div>
+                    <div class="proc-line"></div>
+                    <h3>Découverte</h3>
+                    <p>On analyse vos objectifs, votre marché et votre identité pour bâtir une stratégie sur-mesure.</p>
+                </div>
+                <div class="proc-step reveal-up" style="--d:0.1s">
+                    <div class="proc-num">02</div>
+                    <div class="proc-line"></div>
+                    <h3>Design</h3>
+                    <p>Maquettes, wireframes et prototypes pour valider l'expérience avant de coder la moindre ligne.</p>
+                </div>
+                <div class="proc-step reveal-up" style="--d:0.2s">
+                    <div class="proc-num">03</div>
+                    <div class="proc-line"></div>
+                    <h3>Développement</h3>
+                    <p>Code propre, performances optimisées et SEO intégré dès le début du développement.</p>
+                </div>
+                <div class="proc-step reveal-up" style="--d:0.3s">
+                    <div class="proc-num">04</div>
+                    <div class="proc-line"></div>
+                    <h3>Lancement</h3>
+                    <p>Mise en ligne, tests cross-device et accompagnement post-lancement pour un démarrage réussi.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="contact">
+        <div class="contact-bg-word">CONTACT</div>
+        <div class="container contact-grid">
+            <div class="contact-info">
+                <div class="section-label reveal-up">CONTACT</div>
+                <h2 class="section-title reveal-split">Prêt à <em>décoller</em> ?</h2>
+                <p class="reveal-up">Discutons de votre projet et transformons vos idées en réalité numérique depuis Rodez.</p>
+                <div class="contact-items reveal-up" style="--d:0.1s">
+                    <a href="mailto:digitalcommagency@outlook.fr" class="c-item">
+                        <div class="c-icon">✉</div>
+                        <div>
+                            <span class="c-label">Email</span>
+                            <span class="c-val">digitalcommagency@outlook.fr</span>
+                        </div>
+                    </a>
+                    <a href="tel:+33661724469" class="c-item">
+                        <div class="c-icon">✆</div>
+                        <div>
+                            <span class="c-label">Téléphone</span>
+                            <span class="c-val">06 61 72 44 69</span>
+                        </div>
+                    </a>
+                    <div class="c-item">
+                        <div class="c-icon">⊕</div>
+                        <div>
+                            <span class="c-label">Adresse</span>
+                            <span class="c-val">Rodez, France</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="contact-form-wrap reveal-up" style="--d:0.2s">
+                <form id="contactForm" class="contact-form">
+                    <div class="form-row">
+                        <div class="f-field">
+                            <input type="text" id="fname" name="name" required autocomplete="off">
+                            <label for="fname">Nom / Entreprise</label>
+                            <div class="f-line"></div>
+                        </div>
+                        <div class="f-field">
+                            <input type="email" id="femail" name="email" required autocomplete="off">
+                            <label for="femail">Email</label>
+                            <div class="f-line"></div>
+                        </div>
+                    </div>
+                    <div class="f-field">
+                        <textarea id="fmsg" name="message" rows="5" required></textarea>
+                        <label for="fmsg">Décrivez votre projet</label>
+                        <div class="f-line"></div>
+                    </div>
+                    <button type="submit" class="btn-primary magnetic form-btn">
+                        <span>Envoyer le message</span>
+                        <svg viewBox="0 0 24 24" fill="none"><path d="M7 17L17 7M17 7H7M17 7V17" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+                    </button>
+                    <div class="form-success" id="formSuccess">
+                        <span>✓</span> Message envoyé — on vous répond rapidement !
+                    </div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container footer-inner">
+            <span>© 2026 DigitalCommAgency. Tous droits réservés.</span>
+            <a href="mailto:digitalcommagency@outlook.fr" class="footer-email">digitalcommagency@outlook.fr</a>
+        </div>
+    </footer>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
